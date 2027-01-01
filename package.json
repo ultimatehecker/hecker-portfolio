@@ -12,7 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.5.3"
+    "astro": "^7.5.4"
   },
   "allowScripts": {
     "esbuild": true
